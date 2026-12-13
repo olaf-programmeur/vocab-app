@@ -36,7 +36,8 @@ export default function App() {
   const closeWords = () => setWordStack([]);                  // tout fermer (clic en dehors)
 
   // UI
-  const [mode, setMode] = useState("cartes");
+  // Écran d'ouverture : « Mes listes » (demandé le 13.12.2026, à la place des catégories).
+  const [mode, setMode] = useState("listes");
   const changerMode = (m) => {
     setMode(m);
     // Changer d'écran remet le contexte à zéro : sans cela on se retrouve
